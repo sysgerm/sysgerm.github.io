@@ -1,0 +1,30 @@
+baseURL = "https://sysgerm.github.io/"
+locale = "en-us"
+disableKinds = ["taxonomy", "term"]
+title = "sys"
+theme = "hugo-theme-console"
+enableRobotsTXT = true
+
+[params]
+  description = "welcome to my side of the internet"
+  # "sys" is already short; cutting it on mobile turns it into "sy"
+  titleCutting = false
+  animateStyle = "animated zoomIn fast"
+
+  [[params.navlinks]]
+  name = "about/"
+  url = "/about/"
+
+  [[params.navlinks]]
+  name = "posts/"
+  url = "/posts/"
+
+  [[params.navlinks]]
+  name = "projects/"
+  url = "/projects/"
+
+[markup]
+  [markup.highlight]
+    noClasses = false
+  [markup.goldmark.renderer]
+    unsafe = false

@@ -1,0 +1,98 @@
+/* Off the prompt flow so typing does not shift the header, but still a real
+   input so a phone keyboard opens. The theme cursor keeps blinking. */
+.terminal-prompt input.egg-key,
+.terminal-prompt input.egg-key:focus {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 2.4em;
+    height: 1.6em;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    opacity: 0;
+    background: transparent;
+    font-size: 16px;
+    box-shadow: none;
+    appearance: none;
+}
+
+.egg-out {
+    margin: 0.2em 0 0;
+    min-height: 1.4em;
+    color: var(--font-color);
+    white-space: pre;
+}
+
+.egg-cmd:empty {
+    display: none;
+}
+
+.egg-cmd::before {
+    content: "$ ";
+    color: var(--secondary-color);
+}
+
+.egg-result {
+    color: var(--secondary-color);
+    white-space: pre-wrap;
+}
+
+/* The file-manager shot is a small proof, not a full-width figure. */
+.terminal img[src$="IP4.png"] {
+    width: 20rem;
+    max-width: 100%;
+    height: auto;
+}
+
+/* One flat block. The theme paints a border and padding on pre, then a
+   second background on pre code, which reads as a thick white frame. */
+.terminal pre {
+    background: var(--code-bg-color);
+    border: none;
+    color: var(--font-color);
+    padding: 0.75em 1em;
+}
+
+.terminal pre code,
+.terminal .chroma {
+    background: transparent;
+    color: var(--font-color);
+    display: block;
+    min-width: 0;
+}
+
+.terminal .chroma .k,
+.terminal .chroma .kd,
+.terminal .chroma .kn,
+.terminal .chroma .kr,
+.terminal .chroma .kt,
+.terminal .chroma .kc,
+.terminal .chroma .nf,
+.terminal .chroma .nc,
+.terminal .chroma .na,
+.terminal .chroma .nt,
+.terminal .chroma .nx { color: var(--primary-color); }
+
+.terminal .chroma .s,
+.terminal .chroma .s1,
+.terminal .chroma .s2,
+.terminal .chroma .sa,
+.terminal .chroma .sb,
+.terminal .chroma .sc,
+.terminal .chroma .dl,
+.terminal .chroma .sd { color: var(--secondary-color); }
+
+.terminal .chroma .c,
+.terminal .chroma .c1,
+.terminal .chroma .cm,
+.terminal .chroma .cs,
+.terminal .chroma .cp { color: var(--secondary-color); font-style: italic; }
+
+.terminal .chroma .m,
+.terminal .chroma .mi,
+.terminal .chroma .mf,
+.terminal .chroma .mb,
+.terminal .chroma .mh,
+.terminal .chroma .mo { color: var(--font-color); }
